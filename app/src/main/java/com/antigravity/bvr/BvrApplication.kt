@@ -5,6 +5,7 @@ import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.content.Context
 import android.os.Build
+import com.antigravity.bvr.ads.AdManager
 
 class BvrApplication : Application() {
 
@@ -15,6 +16,7 @@ class BvrApplication : Application() {
 
     override fun onCreate() {
         super.onCreate()
+        AdManager.initialize(this)
         createNotificationChannel()
     }
 

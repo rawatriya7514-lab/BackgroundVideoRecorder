@@ -631,6 +631,13 @@
                 android:textColor="@color/text_muted"
                 android:textSize="11sp" />
 
+            <FrameLayout
+                android:id="@+id/ad_banner_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="center" />
+
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>
 

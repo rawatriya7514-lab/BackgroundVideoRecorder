@@ -15,6 +15,7 @@ import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.LinearLayoutManager
+import com.antigravity.bvr.ads.AdManager
 import com.antigravity.bvr.data.VideoRecording
 import com.antigravity.bvr.data.VideoRepository
 import com.antigravity.bvr.databinding.ActivityGalleryBinding
@@ -65,6 +66,8 @@ class GalleryActivity : AppCompatActivity() {
         setupRecyclerView()
         setupListeners()
         loadVideos()
+        AdManager.attachBanner(this, binding.adBannerContainer)
+        AdManager.showInterstitialIfReady(this)
     }
 
     private fun setupToolbar() {

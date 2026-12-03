@@ -24,6 +24,7 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import com.antigravity.bvr.R
+import com.antigravity.bvr.ads.AdManager
 import com.antigravity.bvr.databinding.ActivityMainBinding
 import com.antigravity.bvr.service.BackgroundRecordingService
 import com.antigravity.bvr.service.RecordingServiceState
@@ -73,6 +74,7 @@ class MainActivity : AppCompatActivity() {
         setupListeners()
         observeRecordingState()
         checkConsentAndPermissions()
+        AdManager.attachBanner(this, binding.adBannerContainer)
     }
 
     override fun onResume() {
